@@ -29,6 +29,12 @@ require("lazy").setup({
 		{ "nvim-treesitter/nvim-treesitter", opts = { ensure_installed = {} } },
 	},
 })
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = "nix",
+  callback = function()
+    vim.opt_local.equalprg = "nixfmt"
+  end,
+})
 
 vim.g.clipboard = {
 	name = "wl-clipboard (Wayland)",

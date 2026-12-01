@@ -58,5 +58,7 @@
 
 		#tailscale
 		jq
+
+		nixfmt
 	];
 }

@@ -7,6 +7,7 @@
 		vimAlias = true;
 		viAlias = true;
 		plugins = {
+			none-ls.sources.formatting.nixfmt.enable = true;
 			lsp = {
 				enable = true;
 				servers = {
