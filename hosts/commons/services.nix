@@ -25,5 +25,8 @@
 				variant = "";
 			};
 		};
+		tailscale = {
+			enable = true;
+		};
 	};
 }
