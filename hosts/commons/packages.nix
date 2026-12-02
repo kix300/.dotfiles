@@ -60,5 +60,7 @@
 		jq
 
 		nixfmt
+		#dns
+		dig
 	];
 }
