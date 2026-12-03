@@ -78,6 +78,7 @@
 		};
 	};
 	security = {
+		pki.certificateFiles = [ ./cert/rootCA.pem ];
 		rtkit.enable = true;
 		polkit.enable = true;
 		polkit.extraConfig = ''
