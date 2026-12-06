@@ -27,7 +27,7 @@
 		matugen
 		hyprshot
 		kitty
-		discord
+		vesktop
 		loupe
 		lua
 		pavucontrol

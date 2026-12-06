@@ -59,7 +59,7 @@ hl.on("hyprland.start", function ()
 
   hl.exec_cmd("zen-beta")
   hl.exec_cmd("steam")
-  hl.exec_cmd("discord")
+  hl.exec_cmd("vesktop")
 end)
 
 ----------------
@@ -90,8 +90,8 @@ hl.window_rule({
 })
 
 hl.window_rule({
-  name      = "spawn-discord",
-  match     = { class = "discord" },
+  name      = "spawn-vesktop",
+  match     = { class = "vesktop" },
   workspace = "special:magic",
 })
 
