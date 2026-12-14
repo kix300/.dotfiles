@@ -19,6 +19,9 @@
 			efi.canTouchEfiVariables = true;
 		};
 	};
+
+	# kix conf of nixvim
+	kixvim.enable = true;
 	console.useXkbConfig = true;
 	hardware = {
 		#luminausité de l'ecran

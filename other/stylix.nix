@@ -14,15 +14,6 @@
 			xfce.enable = true;
 			wofi.enable = true;
 			zed.enable = false;
-			nixvim = {
-				enable = false;
-				plugin = "base16-nvim";
-				transparentBackground = {
-					signColumn = true;
-					numberLine = true;
-					main = true;
-				};
-			};
 		};
 
 	};

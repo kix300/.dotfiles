@@ -2,7 +2,6 @@
 {
 	imports = [
 		# ./../../commons/stylix.nix
-		./../../other/nixvim/nixvim.nix
 		./programs
 	];
 
