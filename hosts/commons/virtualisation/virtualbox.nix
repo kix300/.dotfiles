@@ -12,8 +12,8 @@
       enableExtensionPack = true;
     };
     guest = {
-      enable = true;
-      dragAndDrop = true;
+      enable = false;
+      dragAndDrop = false;
     };
   };
 }
