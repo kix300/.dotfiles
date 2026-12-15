@@ -5,6 +5,7 @@
     ./hardware-configuration.nix
     ../commons/default.nix
     ../commons/virtualisation/k3s.nix
+    ../commons/virtualisation/virtualbox.nix
   ];
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
