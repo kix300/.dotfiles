@@ -1,10 +1,10 @@
 # docker.nix cannot be in same time as podman.nix
-{ _ , ...}:
+{ _, ... }:
 {
-	virtualisation = {
-		docker = {
-			enable = true;
-		};
-	};
+  virtualisation = {
+    docker = {
+      enable = true;
+    };
+  };
 
 }

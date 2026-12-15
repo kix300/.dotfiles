@@ -1,24 +1,23 @@
-
-{ _ , ... }:
+{ _, ... }:
 
 {
 
-	services = {
-		xserver.xkb = {
-			layout = "us";
-			variant = "";
-		};
+  services = {
+    xserver.xkb = {
+      layout = "us";
+      variant = "";
+    };
 
-		printing.enable = true;
+    printing.enable = true;
 
-		pulseaudio.enable = false;
-		pipewire = {
-			enable = true;
-			alsa.enable = true;
-			alsa.support32Bit = true;
-			pulse.enable = true;
-		};
-		displayManager.gdm.enable = true;
-		desktopManager.gnome.enable = false;
-	};
+    pulseaudio.enable = false;
+    pipewire = {
+      enable = true;
+      alsa.enable = true;
+      alsa.support32Bit = true;
+      pulse.enable = true;
+    };
+    displayManager.gdm.enable = true;
+    desktopManager.gnome.enable = false;
+  };
 }

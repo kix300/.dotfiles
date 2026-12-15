@@ -1,6 +1,6 @@
 { _ }:
 {
-	programs.secretspec = {
-		enable = true;
-	};
+  programs.secretspec = {
+    enable = true;
+  };
 }

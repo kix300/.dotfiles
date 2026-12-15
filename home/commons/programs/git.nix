@@ -1,11 +1,11 @@
-{ _ , ... }:
+{ _, ... }:
 {
-	programs = {
-		lazygit = {
-			enable = true;
-		};
-		git = {
-			enable = true;
-		};
-	};
+  programs = {
+    lazygit = {
+      enable = true;
+    };
+    git = {
+      enable = true;
+    };
+  };
 }

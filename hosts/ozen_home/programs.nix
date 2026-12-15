@@ -1,13 +1,13 @@
-{_, ... }:
+{ _, ... }:
 {
-	programs = {
-		steam = {
-			enable = true;
-			gamescopeSession.enable = true;
-		};
-		gamescope = {
-			enable = true;
-			capSysNice = true;
-		};
-	};
+  programs = {
+    steam = {
+      enable = true;
+      gamescopeSession.enable = true;
+    };
+    gamescope = {
+      enable = true;
+      capSysNice = true;
+    };
+  };
 }

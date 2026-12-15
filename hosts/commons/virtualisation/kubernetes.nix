@@ -1,6 +1,6 @@
 { config, pkgs, ... }:
 let
-  # When using 'easyCerts = true;', the IP address must resolve to the master at the time of creation. 
+  # When using 'easyCerts = true;', the IP address must resolve to the master at the time of creation.
   # In this case, set 'kubeMasterIP = "127.0.0.1";'. Otherwise, you may encounter the following issue: https://github.com/NixOS/nixpkgs/issues/59364.
   kubeMasterIP = "10.1.1.2";
   kubeMasterHostname = "api.kube";
@@ -15,11 +15,14 @@ in
     kompose
     kubectl
     kubernetes
-	kubernetes-helm
+    kubernetes-helm
   ];
 
   services.kubernetes = {
-    roles = ["master" "node"];
+    roles = [
+      "master"
+      "node"
+    ];
     masterAddress = kubeMasterHostname;
     apiserverAddress = "https://${kubeMasterHostname}:${toString kubeMasterAPIServerPort}";
     easyCerts = true;
