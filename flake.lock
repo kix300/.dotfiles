@@ -228,11 +228,11 @@
         "nixvim": "nixvim"
       },
       "locked": {
-        "lastModified": 1797266124,
-        "narHash": "sha256-70HuDhqEQGkOsb+6+2y3eWV+qMVpA6J97NrJvtqxd6Y=",
+        "lastModified": 1797428361,
+        "narHash": "sha256-Q1pn+NuOFEvcvhVnCdIvUo3gpoCdBjTmvCcAGcX9LC0=",
         "owner": "kix300",
         "repo": "KixVim",
-        "rev": "47bf31574bc9d4f9cbab9d90d3b0f76ab2400922",
+        "rev": "b5acf5beab148e963fb0e86f6a642d08a50291f1",
         "type": "github"
       },
       "original": {
