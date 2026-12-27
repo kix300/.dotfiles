@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ pkgs, ... }:
 
 let
   virt-manager-x11 = pkgs.symlinkJoin {
@@ -24,7 +24,7 @@ in
         vhostUserPackages = with pkgs; [ virtiofsd ];
       };
     };
-    spiceUSBRedirection.enable = true;
+    spiceUSBRedirection.enable = false;
   };
   systemd.services.libvirt-default-network = {
     description = "Start libvirt default network";
