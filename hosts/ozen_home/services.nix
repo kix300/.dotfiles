@@ -32,4 +32,26 @@
     desktopManager.gnome.enable = lib.mkForce false;
   };
 
+  systemd = {
+    sleep.settings.Sleep = {
+      AllowSuspend = "no";
+      AllowHibernation = "no";
+      AllowSuspendThenHibernate = "no";
+      AllowHybridSleep = "no";
+    };
+
+    user.services = {
+      xdg-desktop-portal-hyprland = {
+        enable = true;
+        wantedBy = [ "graphical-session.target" ];
+        after = [ "graphical-session.target" ];
+      };
+
+      xdg-desktop-portal = {
+        enable = true;
+        wantedBy = [ "graphical-session.target" ];
+        after = [ "graphical-session.target" ];
+      };
+    };
+  };
 }

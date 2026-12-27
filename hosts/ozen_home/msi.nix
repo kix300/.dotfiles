@@ -10,4 +10,17 @@
       ExecStart = "${config.hardware.nvidia.package.bin}/bin/nvidia-smi -pl 160";
     };
   };
+
+  services.xserver.videoDrivers = [
+    "nvidia"
+    "nvidia_drm"
+    "nvidia_modeset"
+  ];
+  hardware = {
+
+    nvidia.package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
+    enableRedistributableFirmware = true;
+    graphics.enable = true;
+    nvidia.open = false;
+  };
 }

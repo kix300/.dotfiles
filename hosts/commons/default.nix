@@ -5,6 +5,7 @@
     ./packages.nix
     ./programs.nix
     ./services.nix
+    ./hardware.nix
     ./virtualisation/libvirt.nix
     ./virtualisation/docker.nix
   ];
@@ -23,31 +24,6 @@
   # kix conf of nixvim
   kixvim.enable = true;
   console.useXkbConfig = true;
-  hardware = {
-    #luminausité de l'ecran
-    i2c.enable = true;
-    bluetooth = {
-      enable = true;
-      powerOnBoot = true;
-      settings = {
-        LE = {
-          MinConnectionInterval = 16;
-          MaxConnectionInterval = 16;
-          ConnectionLatency = 10;
-          ConnectionSupervisionTimeout = 100;
-        };
-        General = {
-          Experimental = true;
-        };
-        Policy = {
-          AutoEnable = true;
-        };
-      };
-    };
-    graphics = {
-      enable = true;
-    };
-  };
 
   time.timeZone = "Europe/Paris";
 
@@ -66,19 +42,6 @@
     };
   };
 
-  systemd.user.services.polkit-gnome-authentication-agent-1 = {
-    description = "polkit-gnome-authentication-agent-1";
-    wantedBy = [ "graphical-session.target" ];
-    wants = [ "graphical-session.target" ];
-    after = [ "graphical-session.target" ];
-    serviceConfig = {
-      Type = "simple";
-      ExecStart = "${pkgs.polkit_gnome}/libexec/polkit-gnome-authentication-agent-1";
-      Restart = "on-failure";
-      RestartSec = 1;
-      TimeoutStopSec = 10;
-    };
-  };
   security = {
     pki.certificateFiles = [ ./cert/rootCA.pem ];
     rtkit.enable = true;
