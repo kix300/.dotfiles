@@ -11,8 +11,8 @@
     ./programs.nix
     ./other.nix
     #./msi.nix # on amd now
-    ./amd.nix
     ../commons/default.nix
+    ../commons/amd.nix
     ../commons/prepkgs.nix
   ];
 

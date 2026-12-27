@@ -8,6 +8,7 @@
     ./services.nix
     ./other.nix
     ../commons/default.nix
+    ../commons/amd.nix
     ../commons/virtualisation/k3s.nix
     ../commons/virtualisation/virtualbox.nix
   ];
