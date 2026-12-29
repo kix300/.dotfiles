@@ -5,6 +5,7 @@
 		[
 		./hardware-configuration.nix
 		../commons
+		../commons/virtualisation/k3s.nix
 		./services.nix
 		# ./niri.nix
 		];
@@ -44,11 +45,13 @@
 	users.users.kiki = {
 		isNormalUser = true;
 		description = "kiki";
-		extraGroups = [ "networkmanager" "wheel" "docker"];
+		extraGroups = [ "networkmanager" "wheel" "docker" "libvirt" "kvm"];
 		packages = with pkgs; [
 			kubernetes
 			kubernetes-helm
 			kdePackages.kate
+			vagrant
+			nfs-utils
 		];
 	};
 
