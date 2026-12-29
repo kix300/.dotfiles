@@ -55,8 +55,8 @@
 	virtualisation = {
 		virtualbox = {
 			guest = {
-				enable = false;
-				dragAndDrop = false;
+				enable = true;
+				dragAndDrop = true;
 			};
 		};
 	};

@@ -9,7 +9,7 @@
 			window = {
 				# opacity = 0.8;
 				# blur = true;
-				decorations = "none";
+				# decorations = "none";
 				padding = {
 					x = 6;
 					y = 6;
