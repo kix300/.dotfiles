@@ -13,6 +13,8 @@
 	boot.loader.grub.enable = true;
 	boot.loader.grub.device = "/dev/sda";
 	boot.loader.grub.useOSProber = true;
+	boot.kernelModules = [ "kvm-amd" ];
+	networking.firewall.trustedInterfaces = [ "virbr0" "virbr1" "virbr2" ];
 
 	networking.hostName = "kiki";
 	nix.settings.experimental-features = [
@@ -54,6 +56,7 @@
 			nfs-utils
 		];
 	};
+	services.nfs.server.enable = true;
 
 	virtualisation = {
 		virtualbox = {
