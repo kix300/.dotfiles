@@ -13,12 +13,6 @@
 		"nix-command"
 		"flakes"
 	];
-	boot = {
-		loader = {
-			systemd-boot.enable = true;
-			efi.canTouchEfiVariables = true;
-		};
-	};
 	console.useXkbConfig = true;
 	hardware = {
 		#luminausité de l'ecran

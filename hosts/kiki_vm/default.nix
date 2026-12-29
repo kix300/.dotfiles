@@ -4,8 +4,7 @@
 	imports =
 		[
 		./hardware-configuration.nix
-		../commons/programs.nix
-		../commons/packages.nix
+		../commons
 		./services.nix
 		# ./niri.nix
 		];
@@ -45,7 +44,7 @@
 	users.users.kiki = {
 		isNormalUser = true;
 		description = "kiki";
-		extraGroups = [ "networkmanager" "wheel" ];
+		extraGroups = [ "networkmanager" "wheel" "docker"];
 		packages = with pkgs; [
 			kubernetes
 			kubernetes-helm
