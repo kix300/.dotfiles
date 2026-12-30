@@ -17,5 +17,6 @@
     hardware
     libvirt
     docker
+    amd
   ];
 }
