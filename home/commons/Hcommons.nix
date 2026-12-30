@@ -1,7 +1,6 @@
 { pkgs, ... }:
 {
   imports = [
-    # ./../../commons/stylix.nix
     ./programs
   ];
 
