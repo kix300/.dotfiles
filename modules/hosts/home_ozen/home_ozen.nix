@@ -4,7 +4,6 @@
     #nixos modules
     (with self.nixosModules; [
       hyprland
-      amd
       prepkgs
     ])
     ++ [

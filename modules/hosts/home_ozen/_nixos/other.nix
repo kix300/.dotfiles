@@ -23,20 +23,6 @@
     #   "192.168.1.52" = [ "forgejo.kix.lab" ];
     # };
     networkmanager.enable = true;
-    wireless.iwd = {
-      enable = false;
-      settings = {
-        General = {
-          EnableNetworkConfiguration = true;
-        };
-        IPv6 = {
-          Enabled = true;
-        };
-        Settings = {
-          AutoConnect = true;
-        };
-      };
-    };
   };
 
   boot = {
