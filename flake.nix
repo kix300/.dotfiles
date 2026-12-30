@@ -2,6 +2,7 @@
   description = "Kix's Flake";
 
   inputs = {
+    import-tree.url = "github:vic/import-tree";
     flake-parts = {
       url = "github:hercules-ci/flake-parts";
       inputs.nixpkgs-lib.follows = "nixpkgs";
@@ -28,8 +29,7 @@
     inputs@{ flake-parts, ... }:
     flake-parts.lib.mkFlake { inherit inputs; } {
       imports = [
-        ./other/hosts.nix
-        ./other/home-manager.nix
+        (inputs.import-tree ./modules)
       ];
     };
 }
