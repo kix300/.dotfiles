@@ -1,6 +1,6 @@
 { _, ... }:
 {
-  flake.nixosModules.hyprland = { pkgs, lib, ... }: {
+  flake.nixosModules.niri = { pkgs, lib, ... }: {
     programs.niri = {
       enable = true;
       useNautilus = true;
@@ -25,7 +25,7 @@
     };
   };
 
-  flake.modules.homeManager.hyprland = {
+  flake.modules.homeManager.niri = {
     xdg.configFile."niri/config.kdl".source = conf/config.kdl;
   };
 }
