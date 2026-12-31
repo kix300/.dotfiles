@@ -6,12 +6,8 @@
       "nix-command"
       "flakes"
     ];
-    boot = {
-      loader = {
-        systemd-boot.enable = true;
-        efi.canTouchEfiVariables = true;
-      };
-    };
+
+    networking.networkmanager.enable = true;
 
     # kix conf of nixvim
     kixvim.enable = true;

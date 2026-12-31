@@ -21,15 +21,7 @@
           };
         };
       };
-      sddm.enable = lib.mkForce false;
-      gdm.enable = lib.mkForce false;
     };
-    thermald.enable = lib.mkForce false;
-    xserver = {
-      enable = lib.mkForce false;
-    };
-    desktopManager.plasma6.enable = lib.mkForce false;
-    desktopManager.gnome.enable = lib.mkForce false;
   };
 
   systemd = {

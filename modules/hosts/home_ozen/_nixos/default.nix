@@ -10,7 +10,6 @@
     ./services.nix
     ./programs.nix
     ./other.nix
-    #./msi.nix # on amd now
   ];
 
   # This value determines the NixOS release from which the default

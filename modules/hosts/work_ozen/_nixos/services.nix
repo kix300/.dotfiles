@@ -22,10 +22,7 @@
           };
         };
       };
-      sddm.enable = false;
-      gdm.enable = false;
     };
-    xserver.displayManager.lightdm.enable = false;
     printing.enable = true;
     asusd.enable = true;
     power-profiles-daemon.enable = true;

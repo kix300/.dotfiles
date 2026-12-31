@@ -1,6 +1,17 @@
-{ lib, ... }:
+{ _, ... }:
 {
-  flake.nixosModules.prepkgs = { pkgs, ... }: {
+  flake.nixosModules.steam = { pkgs, lib, ... }: {
+    programs = {
+      steam = {
+        enable = true;
+        gamescopeSession.enable = true;
+      };
+      gamescope = {
+        enable = true;
+        capSysNice = true;
+      };
+    };
+
     nixpkgs.config.allowUnfreePredicate =
       pkg:
       builtins.elem (lib.getName pkg) [

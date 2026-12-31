@@ -4,7 +4,6 @@
     #nixos modules
     (with self.nixosModules; [
       niri
-      prepkgs
       virtualbox
       k3s
     ])

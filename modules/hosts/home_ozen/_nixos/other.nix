@@ -1,5 +1,4 @@
 {
-  pkgs,
   lib,
   ...
 }:
@@ -18,23 +17,8 @@
 
   networking = {
     hostName = "ozen_home";
-    # Dns on home lab
-    # hosts = {
-    #   "192.168.1.52" = [ "forgejo.kix.lab" ];
-    # };
-    networkmanager.enable = true;
   };
 
-  boot = {
-    loader = {
-      grub = {
-        enable = true;
-        device = "/dev/sda";
-      };
-      systemd-boot.enable = lib.mkForce false;
-      efi.canTouchEfiVariables = lib.mkForce false;
-    };
-  };
   #env variable for guitar plugin
   environment.variables = {
     LV2_PATH = [
@@ -45,6 +29,14 @@
     ];
   };
   boot = {
+    loader = {
+      grub = {
+        enable = true;
+        device = "/dev/sda";
+      };
+      systemd-boot.enable = lib.mkForce false;
+      efi.canTouchEfiVariables = lib.mkForce false;
+    };
     kernelModules = [
       "rtl88x2bu"
       "ucsi_ccg"
@@ -58,26 +50,5 @@
       # "pcie_port_pm=off"
 
     ];
-  };
-  xdg.portal = {
-    enable = true;
-    extraPortals = [
-      pkgs.xdg-desktop-portal-hyprland
-      pkgs.xdg-desktop-portal-gtk
-    ];
-    configPackages = [ pkgs.xdg-desktop-portal-hyprland ];
-    config = {
-      common = {
-        default = [ "gtk" ];
-      };
-      hyprland = {
-        default = [
-          "hyprland"
-          "gtk"
-        ];
-        "org.freedesktop.impl.portal.Screenshot" = [ "hyprland" ];
-        "org.freedesktop.impl.portal.ScreenCast" = [ "hyprland" ];
-      };
-    };
   };
 }

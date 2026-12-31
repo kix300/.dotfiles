@@ -5,6 +5,7 @@
     (with self.nixosModules; [
       hyprland
       prepkgs
+      steam
     ])
     ++ [
       # self.modules.nixos.hyprland

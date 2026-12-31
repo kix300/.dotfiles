@@ -5,13 +5,17 @@
 
   networking = {
     hostName = "laptop_work";
-    networkmanager.enable = true;
     hosts = {
       "192.168.1.52" = [ "forgejo.kix.lab" ];
       "127.0.0.1" = [ "grafana.lgtm.local" ]; # lgtm
     };
   };
+
   boot = {
+    loader = {
+      systemd-boot.enable = true;
+      efi.canTouchEfiVariables = true;
+    };
     # remove this broken packages i guess ive added it for some wifi problem that come from my box
     # extraModulePackages = with config.boot.kernelPackages; [ rtl8812au ];
     kernelModules = [
