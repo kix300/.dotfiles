@@ -1,6 +1,7 @@
-{ _, ... }:
+{ self, ... }:
 {
   flake.nixosModules.niri = { pkgs, lib, ... }: {
+    imports = [ self.nixosModules.noctalia ];
     programs.niri = {
       enable = true;
       useNautilus = true;
@@ -23,6 +24,12 @@
         };
       };
     };
+
+    environment.systemPackages = with pkgs; [
+      xwayland-satellite
+      xwayland
+      nautilus
+    ];
   };
 
   flake.modules.homeManager.niri = {

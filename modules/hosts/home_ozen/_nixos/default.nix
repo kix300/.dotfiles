@@ -7,9 +7,8 @@
   imports = [
     ./hardware-configuration.nix
     ./packages.nix
-    ./services.nix
-    ./programs.nix
-    ./other.nix
+    ./core.nix
+    ./user.nix
   ];
 
   # This value determines the NixOS release from which the default

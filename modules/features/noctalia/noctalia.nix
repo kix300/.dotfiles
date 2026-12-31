@@ -1,10 +1,6 @@
+{ inputs, ... }:
 {
-  lib,
-  pkgs,
-  ...
-}:
-{
-  services = {
+  flake.nixosModules.noctalia = { pkgs, ... }: {
     displayManager = {
       noctalia-greeter = {
         enable = true;
@@ -22,15 +18,9 @@
         };
       };
     };
-  };
 
-  systemd = {
-    sleep.settings.Sleep = {
-      AllowSuspend = "no";
-      AllowHibernation = "no";
-      AllowSuspendThenHibernate = "no";
-      AllowHybridSleep = "no";
-    };
-
+    environment.systemPackages = [
+      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
+    ];
   };
 }

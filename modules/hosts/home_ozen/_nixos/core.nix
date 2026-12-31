@@ -28,6 +28,16 @@
       "/run/current-system/sw/lib/lv2"
     ];
   };
+
+  systemd = {
+    sleep.settings.Sleep = {
+      AllowSuspend = "no";
+      AllowHibernation = "no";
+      AllowSuspendThenHibernate = "no";
+      AllowHybridSleep = "no";
+    };
+
+  };
   boot = {
     loader = {
       grub = {

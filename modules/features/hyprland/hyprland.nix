@@ -1,6 +1,7 @@
-{ _, ... }:
+{ self, ... }:
 {
   flake.nixosModules.hyprland = { pkgs, ... }: {
+    imports = [ self.nixosModules.noctalia ];
     programs.hyprland = {
       portalPackage = pkgs.xdg-desktop-portal-hyprland;
       enable = true;

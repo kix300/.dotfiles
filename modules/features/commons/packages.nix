@@ -1,6 +1,8 @@
 { inputs, ... }:
 {
   flake.nixosModules.packages = { pkgs, ... }: {
+
+    nixpkgs.config.allowUnfree = true;
     environment.systemPackages = with pkgs; [
       vim
       fish
@@ -35,7 +37,6 @@
       thunar
       wayvnc
       inputs.zen-browser.packages."${stdenv.hostPlatform.system}".default
-      inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 
       #ozen
       obs-studio
