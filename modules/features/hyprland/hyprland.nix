@@ -46,6 +46,10 @@
       };
     };
 
+    environment.systemPackages = with pkgs; [
+      hyprshot
+    ];
+
   };
 
   flake.modules.homeManager.hyprland = { pkgs, ... }: {

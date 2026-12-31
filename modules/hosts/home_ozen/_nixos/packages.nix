@@ -26,8 +26,6 @@
     tamgamp-lv2
     neural-amp-modeler-lv2
     bear
-    ddcui
-    ddcutil
     distrobox
     fd
     glfw
@@ -42,29 +40,22 @@
     mpv
     nil
     nodejs
-    norminette
     ntfs3g
     openjdk
     prismlauncher
     python3
     qjackctl
     r2modman
-    revolt-desktop
     signal-desktop
     supabase-cli
     swaylock-fancy
     telegram-desktop
-    util-linux
     vimPlugins.nvim-treesitter-parsers.qmljs
     wine
     wofi
 
     #microphone
     easyeffects
-
-    #kixlab
-    ansible
-    opentofu
 
     # game
     heroic

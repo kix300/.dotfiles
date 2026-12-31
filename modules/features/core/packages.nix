@@ -5,9 +5,9 @@
     nixpkgs.config.allowUnfree = true;
     environment.systemPackages = with pkgs; [
       vim
-      fish
       clang
       clang-tools
+      ddcui
       ddcutil
       gnumake
       ghostty
@@ -23,19 +23,15 @@
       bluez
       btop-cuda
       brightnessctl
-      clang-tools
       comma
       cmake
       gh
       matugen
-      hyprshot
-      kitty
       vesktop
       loupe
       lua
       pavucontrol
       thunar
-      wayvnc
       inputs.zen-browser.packages."${stdenv.hostPlatform.system}".default
 
       #ozen
